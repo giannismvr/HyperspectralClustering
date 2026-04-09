@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+fuzzy-c-means
+tensorflow
+jupyter
+ipykernel

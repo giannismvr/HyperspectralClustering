@@ -1,0 +1,87 @@
+# ------------------------------
+# Python bytecode and caches
+# ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ------------------------------
+# Build / packaging artifacts
+# ------------------------------
+build/
+dist/
+site/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# ------------------------------
+# Virtual environments
+# ------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# ------------------------------
+# Jupyter
+# ------------------------------
+.ipynb_checkpoints/
+
+# ------------------------------
+# Test and coverage
+# ------------------------------
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# ------------------------------
+# Logs and local runtime files
+# ------------------------------
+*.log
+*.tmp
+*.temp
+
+# ------------------------------
+# IDE/editor metadata
+# ------------------------------
+.idea/
+.vscode/
+
+# ------------------------------
+# OS-generated files
+# ------------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Large local data / model artifacts
+# Keep these ignored unless intentionally versioned
+# ------------------------------
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+
+# Archives and exports
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Project-specific large data folders/files
+2750/
+EuroSAT.zip
+salinas_image.npy
+salinas_labels.npy
+
